@@ -1,9 +1,6 @@
 <h1 align="center">Hi 👋, I'm Brijendra</h1>
 <h3 align="center">A Computer Engineering Student from India, currently learning DevOps, cloud computing, and automation.”</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=brijendra-baghel&label=Profile%20views&color=0e75b6&style=flat" alt="brijendra-baghel" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=brijendra-baghel" alt="brijendra-baghel" /></a> </p>
 
 - 🌱 I’m currently learning **Fast API**
 
