@@ -1,7 +1,7 @@
 # Hey Everyone! I'm [Brijendra Baghel a.k.a brijendr4!](https://github.com/brijendr4)
 <br><br>
 
-<a href="(https://www.linkedin.com/in/brijendra007?utm_source=share_via&utm_content=profile&utm_medium=member_android)">
+<a href="https://www.linkedin.com/in/brijendra007?utm_source=share_via&utm_content=profile&utm_medium=member_android">
   <img align="left" alt="brijendr4's Linkedin" width="100px" src="https://img.shields.io/badge/Linkedin-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white" />
 </a>
 <a href="https://github.com/brijendr4">
