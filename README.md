@@ -1,4 +1,4 @@
-# Hey Everyone! I'm [Brijendra Baghel a.k.a brijendr4!](https://github.com/brijendr4)
+# Hey Everyone! I'm [Brijendra Baghel !](https://github.com/brijendr4)
 <br><br>
 
 <a href="https://www.linkedin.com/in/brijendra007?utm_source=share_via&utm_content=profile&utm_medium=member_android">
